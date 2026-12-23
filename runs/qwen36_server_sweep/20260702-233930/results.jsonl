@@ -1,0 +1,1 @@
+{"model": "base_q2_k_xl", "variant": "none", "prompt": "code", "status": "ok", "completion_tokens": 512, "client_elapsed_sec": 17.731, "client_tps": 28.876, "total_elapsed_sec": 39.757, "log": "runs/qwen36_server_sweep/20260702-233930/base_q2_k_xl__none__code.log", "server_eval_ms": 16972.42, "server_tokens": 512, "server_tps": 30.17}

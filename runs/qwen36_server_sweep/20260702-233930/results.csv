@@ -1,0 +1,2 @@
+model,variant,prompt,status,completion_tokens,client_elapsed_sec,client_tps,server_eval_ms,server_tokens,server_tps,draft_acceptance,draft_accepted,draft_generated,draft_mean_len,total_elapsed_sec,log
+base_q2_k_xl,none,code,ok,512,17.731,28.876,16972.42,512,30.17,,,,,39.757,runs/qwen36_server_sweep/20260702-233930/base_q2_k_xl__none__code.log

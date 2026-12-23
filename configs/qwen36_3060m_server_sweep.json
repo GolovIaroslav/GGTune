@@ -1,0 +1,62 @@
+{
+  "time_budget_minutes": 120,
+  "stop_timeout_seconds": 180,
+  "llama_server": "/data/llama.cpp-next/build/bin/llama-server",
+  "lib_dir": "/data/llama.cpp-next/build/bin",
+  "port": 8081,
+  "common_args": [
+    "-ngl", "999",
+    "-ncmoe", "30",
+    "-fa", "on",
+    "-t", "8",
+    "-tb", "8",
+    "-ctk", "q8_0",
+    "-ctv", "q8_0",
+    "-c", "40000",
+    "--parallel", "1",
+    "--batch-size", "1024",
+    "--ubatch-size", "512",
+    "--no-mmap",
+    "--prio", "2",
+    "--jinja"
+  ],
+  "models": [
+    {
+      "name": "base_q2_k_xl",
+      "path": "/data/lm-studio-models/unsloth/Qwen3.6-35B-A3B-GGUF/Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf",
+      "variants": ["none", "ngram"]
+    },
+    {
+      "name": "base_iq3_s",
+      "path": "/data/lm-studio-models/unsloth/Qwen3.6-35B-A3B-GGUF/Qwen3.6-35B-A3B-UD-IQ3_S.gguf",
+      "variants": ["none", "ngram"]
+    },
+    {
+      "name": "base_iq3_xxs",
+      "path": "/data/lm-studio-models/unsloth/Qwen3.6-35B-A3B-GGUF/Qwen3.6-35B-A3B-UD-IQ3_XXS.gguf",
+      "variants": ["none", "ngram"]
+    },
+    {
+      "name": "mtp_q2_k_xl",
+      "path": "/data/lm-studio-models/unsloth/Qwen3.6-35B-A3B-MTP-GGUF/Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf",
+      "variants": ["none", "draft_mtp_n2", "draft_mtp_n3", "ngram_mtp_n2"]
+    },
+    {
+      "name": "mtp_iq3_xxs",
+      "path": "/data/lm-studio-models/unsloth/Qwen3.6-35B-A3B-MTP-GGUF/Qwen3.6-35B-A3B-UD-IQ3_XXS.gguf",
+      "variants": ["none", "draft_mtp_n2", "draft_mtp_n3", "ngram_mtp_n2"]
+    }
+  ],
+  "prompts": [
+    {
+      "name": "code",
+      "max_tokens": 512,
+      "text": "Implement a small LRU cache in Python. Include code and a short explanation."
+    },
+    {
+      "name": "reasoning",
+      "max_tokens": 512,
+      "text": "Explain how asyncio cancellation works in Python and show a minimal robust example."
+    }
+  ]
+}

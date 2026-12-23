@@ -1,0 +1,3 @@
+model,variant,prompt,status,completion_tokens,client_elapsed_sec,client_tps,server_eval_ms,server_tokens,server_tps,draft_acceptance,draft_accepted,draft_generated,draft_mean_len,total_elapsed_sec,log
+mtp_iq3_xxs,none,code,ok,512,17.614,29.067,16976.84,512,30.16,,,,,19.445,runs/qwen36_server_sweep/20260702-235812/mtp_iq3_xxs__none.log
+mtp_iq3_xxs,none,reasoning,ok,512,17.511,29.239,16767.08,512,30.54,,,,,37.06,runs/qwen36_server_sweep/20260702-235812/mtp_iq3_xxs__none.log

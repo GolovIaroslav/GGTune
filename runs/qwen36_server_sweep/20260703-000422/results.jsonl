@@ -1,0 +1,1 @@
+{"model": "mtp_q2_k_xl", "variant": "ngram_mtp_n2", "prompt": "", "status": "server_failed", "log": "runs/qwen36_server_sweep/20260703-000422/mtp_q2_k_xl__ngram_mtp_n2.log"}

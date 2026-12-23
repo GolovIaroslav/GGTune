@@ -1,0 +1,2 @@
+model,variant,prompt,status,completion_tokens,client_elapsed_sec,client_tps,server_eval_ms,server_tokens,server_tps,draft_acceptance,draft_accepted,draft_generated,draft_mean_len,total_elapsed_sec,log
+base_iq3_xxs,none,,server_failed,,,,,,,,,,,,runs/qwen36_server_sweep/20260702-235917/base_iq3_xxs__none.log

@@ -1,0 +1,3 @@
+model,variant,prompt,status,completion_tokens,client_elapsed_sec,client_tps,server_eval_ms,server_tokens,server_tps,draft_acceptance,draft_accepted,draft_generated,draft_mean_len,total_elapsed_sec,log
+mtp_q2_k_xl,ngram_mtp_n2,code,ok,512,14.898,34.368,14285.21,512,35.84,0.83073,319,384,2.66,20.02,runs/qwen36_server_sweep/20260703-000708/mtp_q2_k_xl__ngram_mtp_n2.log
+mtp_q2_k_xl,ngram_mtp_n2,reasoning,ok,512,15.847,32.309,15333.21,512,33.39,0.73366,303,413,2.46,34.919,runs/qwen36_server_sweep/20260703-000708/mtp_q2_k_xl__ngram_mtp_n2.log
